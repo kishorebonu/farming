@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustainable Farming Marketplace</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="main-header">
+            <h1 class="logo">🌾 Sustainable Farming Marketplace</h1>
+            <div class="language-selector">
+                <button class="lang-btn" onclick="changeLanguage('en')" aria-label="English">English</button>
+                <button class="lang-btn" onclick="changeLanguage('hi')" aria-label="Hindi">हिंदी</button>
+                <button class="lang-btn" onclick="changeLanguage('te')" aria-label="Telugu">తెలుగు</button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="welcome-section">
+                <h2 class="main-title" data-i18n="welcome">Welcome to Sustainable Farming Marketplace</h2>
+                <p class="subtitle" data-i18n="subtitle">Sell directly to customers • Fair prices • No middlemen</p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <a href="/farmer.html" class="action-btn farmer-btn" data-i18n="sellCrops">
+                    <span class="btn-icon">👨‍🌾</span>
+                    <span class="btn-text">Sell Crops</span>
+                    <span class="btn-subtitle" data-i18n="listProducts">List Your Products</span>
+                </a>
+                
+                <a href="/buyer.html" class="action-btn buyer-btn" data-i18n="buyCrops">
+                    <span class="btn-icon">🛒</span>
+                    <span class="btn-text">Buy Crops</span>
+                    <span class="btn-subtitle" data-i18n="freshProduce">Fresh from Farmers</span>
+                </a>
+            </div>
+
+            <!-- Info Section -->
+            <div class="info-section">
+                <h3 class="section-title" data-i18n="features">Features</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <span class="feature-icon">💰</span>
+                        <h4 data-i18n="fairPrices">Fair Prices</h4>
+                        <p data-i18n="fairPricesDesc">Get direct payment to your bank account</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🌱</span>
+                        <h4 data-i18n="sustainable">Sustainable</h4>
+                        <p data-i18n="sustainableDesc">Highlight your organic farming practices</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">📱</span>
+                        <h4 data-i18n="simple">Simple</h4>
+                        <p data-i18n="simpleDesc">Easy to use with clear steps</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🔒</span>
+                        <h4 data-i18n="direct">Direct</h4>
+                        <p data-i18n="directDesc">No middlemen, sell directly</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <p data-i18n="footer">Supporting farmers, promoting sustainability</p>
+        </footer>
+    </div>
+
+    <script src="/js/language.js"></script>
+</body>
+</html>

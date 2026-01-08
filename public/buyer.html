@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy Crops - Sustainable Farming Marketplace</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="main-header">
+            <h1 class="logo">🌾 Sustainable Farming Marketplace</h1>
+            <div class="language-selector">
+                <button class="lang-btn" onclick="changeLanguage('en')">English</button>
+                <button class="lang-btn" onclick="changeLanguage('hi')">हिंदी</button>
+                <button class="lang-btn" onclick="changeLanguage('te')">తెలుగు</button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <a href="/" class="back-btn">← Back to Home</a>
+            
+            <div class="welcome-section">
+                <h2 class="form-title" data-i18n="buyFreshCrops">Buy Fresh Crops Directly from Farmers</h2>
+            </div>
+
+            <!-- Filter Section -->
+            <div class="filter-section">
+                <h3 class="filter-title" data-i18n="filterCrops">Filter Crops</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all" onclick="filterCrops('all')" data-i18n="all">All Crops</button>
+                    <button class="filter-btn" data-filter="organic" onclick="filterCrops('organic')" data-i18n="organic">Organic</button>
+                    <button class="filter-btn" data-filter="sustainable" onclick="filterCrops('sustainable')" data-i18n="sustainable">Sustainable</button>
+                </div>
+            </div>
+
+            <!-- Loading Message -->
+            <div id="loading-message" class="message" style="display: none;" data-i18n="loading">Loading crops...</div>
+
+            <!-- Error Message -->
+            <div id="error-message" class="message message-error" style="display: none;"></div>
+
+            <!-- Crops Grid -->
+            <div class="crops-grid" id="crops-grid">
+                <!-- Crops will be loaded here -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="empty-state" style="display: none; text-align: center; padding: 60px; background: white; border-radius: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                <span style="font-size: 80px; display: block; margin-bottom: 20px;">🌾</span>
+                <h3 style="font-size: 24px; color: #666; margin-bottom: 10px;" data-i18n="noCrops">No crops available</h3>
+                <p style="font-size: 18px; color: #999;" data-i18n="checkBackLater">Check back later for fresh produce!</p>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <p data-i18n="footer">Supporting farmers, promoting sustainability</p>
+        </footer>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 2000; align-items: center; justify-content: center;">
+        <div style="background: white; padding: 40px; border-radius: 15px; max-width: 500px; width: 90%; max-height: 90vh; overflow-y: auto;">
+            <h3 id="modal-crop-name" style="font-size: 24px; color: #2d8659; margin-bottom: 20px;"></h3>
+            <div id="modal-crop-info"></div>
+            <button onclick="closeContactModal()" class="btn-large btn-primary" style="margin-top: 20px;">
+                Close
+            </button>
+        </div>
+    </div>
+
+    <script src="/js/language.js"></script>
+    <script src="/js/buyer.js"></script>
+</body>
+</html>

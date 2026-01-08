@@ -1,0 +1,81 @@
+===============================================
+  SUSTAINABLE FARMING MARKETPLACE
+  Quick Start Guide
+===============================================
+
+STEP 1: INSTALL NODE.JS (If not installed)
+--------------------------------------------
+1. Download from: https://nodejs.org/
+2. Install the LTS version
+3. Restart your computer
+4. Verify: Open Command Prompt and type "node --version"
+
+
+STEP 2: OPEN COMMAND PROMPT IN PROJECT FOLDER
+----------------------------------------------
+1. Navigate to the project folder:
+   cd "C:\Users\USER\OneDrive\Documents\Desktop\farming"
+
+2. Or right-click in the farming folder and select:
+   "Open in Terminal" or "Open PowerShell window here"
+
+
+STEP 3: INSTALL DEPENDENCIES
+-----------------------------
+Type this command and press Enter:
+   npm install
+
+Wait for it to finish (may take 1-2 minutes)
+
+
+STEP 4: START THE SERVER
+-------------------------
+Type this command and press Enter:
+   npm start
+
+You should see:
+   "🌾 Sustainable Farming Marketplace server running on http://localhost:3000"
+
+
+STEP 5: OPEN IN BROWSER
+------------------------
+Open your web browser and go to:
+   http://localhost:3000
+
+That's it! The application is now running.
+
+
+===============================================
+  TROUBLESHOOTING
+===============================================
+
+PROBLEM: "node is not recognized"
+SOLUTION: Install Node.js from nodejs.org
+
+PROBLEM: "npm is not recognized"
+SOLUTION: Install Node.js from nodejs.org (npm comes with it)
+
+PROBLEM: "Port 3000 already in use"
+SOLUTION: Change PORT in server.js to 3001 or another number
+
+PROBLEM: Module not found errors
+SOLUTION: Run "npm install" again
+
+PROBLEM: Cannot access localhost:3000
+SOLUTION: Make sure the server is running (you should see the 
+          "server running" message in the terminal)
+
+
+===============================================
+  COMMON COMMANDS
+===============================================
+
+npm install     - Install all required packages (first time only)
+npm start       - Start the server
+npm run dev     - Start with auto-reload (for development)
+Ctrl + C        - Stop the server
+
+
+===============================================
+For detailed instructions, see RUN.md file
+===============================================
